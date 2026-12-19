@@ -19,6 +19,7 @@
 
 ## Software wallets
 - [GitWallet](https://gitwallet.net) — non-custodial multi-chain wallet for Android: 14 blockchains, AI assistant, trading bot. Keys stay on your phone.
+- [Fluid](https://fluidwallet.dpdns.org) — open-source, non-custodial, seed-phrase-only multi-chain wallet with cross-chain swaps and Lightning; legally-minimal-KYC (verification only where a provider legally requires it).
 - Look for wallets that are **non-custodial**, open about where keys are stored, and never ask for your seed phrase.
 
 ## Hardware wallets
